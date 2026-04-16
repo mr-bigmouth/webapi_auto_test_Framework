@@ -1,0 +1,29 @@
+[
+  {
+    "case_name": "支票购买-正常流程",
+    "steps": [
+      {
+        "api": "push_task",
+        "data": {
+          "user_id": 1001,
+          "user_name": "test_user"
+        },
+        "save": ["task_id"]
+      },
+      {
+        "api": "order_confirm",
+        "data": {
+          "amount": 1000
+        },
+        "save": ["order_id"]
+      },
+      {
+        "api": "submit_order",
+        "data": {
+          "agree": true,
+          "remark": "自动化测试"
+        }
+      }
+    ]
+  }
+]
